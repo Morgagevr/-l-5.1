@@ -1,12 +1,10 @@
-#8 ülesanne
+#8 ülesanne  Paaris või paaritu
 
 def is_even(number):
     return number % 2 == 0
 
-print(is_even(8))
-print(is_even(7))
 
-#9 ülesanne
+#9 ülesanne Tervitus
 
 def greet(nimi, keel="et"):
     if keel == "et":
@@ -18,7 +16,7 @@ def greet(nimi, keel="et"):
 
 
 
-#13 ülesanne
+#13 ülesanne Ainulaadsed elemendid
 
 def unique_elements(items):
     result = []
@@ -28,7 +26,7 @@ def unique_elements(items):
     return result
 
 
-#14 ülesanne
+#14 ülesanne Faktoriaal
 
 def factorial(n):
     result = 1
@@ -37,8 +35,8 @@ def factorial(n):
     return result
 
 
-#15 ülesanne
-
+#15 ülesanne Täishäälikud
+ 
 def count_vowels(text):
     vowels = "aeiouõäöü"
     count = 0
@@ -55,24 +53,23 @@ def count_vowels(text):
 
 # Kasutus:
 
-# Ülesanne 8. Paaris või paaritu
+# Ülesanne 8
 print("Kas 8 on paaris?", is_even(8))
 print("Kas 7 on paaris?", is_even(7))
 
-# Ülesanne 9. Tervitus
+# Ülesanne 9
 print(greet("Mari"))
 print(greet("Mari", "fr"))
 
-# Ülesanne 13. Ainulaadsed elemendid
+# Ülesanne 13
 print("Ainulaadsed arvud:", unique_elements([1, 2, 2, 3, 1]))
 print("Ainulaadsed tähed:", unique_elements(["a", "b", "a", "c"]))
 
-# Ülesanne 14. Faktoriaal
+# Ülesanne 14
 print("5 faktoriaal on:", factorial(5))
 print("0 faktoriaal on:", factorial(0))
 
 # Ülesanne 15. Täishäälikud
 print("Täishäälikuid sõnas 'Programmeerimine':", count_vowels("Programmeerimine"))
 print("Täishäälikuid sõnas 'Öötöö':", count_vowels("Öötöö"))
-
 
